@@ -1,0 +1,79 @@
+{
+  "title": "Linux: The Ultimate Guide",
+  "format": "landscape",
+  "fitToAudio": true,
+  "theme": {
+    "backgroundColor": "#0d1117",
+    "textColor": "#c9d1d9",
+    "accentColor": "#58a6ff"
+  },
+  "sections": [
+    {
+      "id": "intro",
+      "type": "hero",
+      "duration": 40,
+      "title": "What is Linux?",
+      "subtitle": "The OS powering the modern web",
+      "body": "From open-source hobby to global tech infrastructure.",
+      "keywords": ["Open Source", "Operating System", "1991"]
+    },
+    {
+      "id": "the_kernel",
+      "type": "explain",
+      "duration": 45,
+      "title": "The Linux Kernel",
+      "description": "The conductor of the orchestra. It manages hardware resources and memory allocation for your apps.",
+      "keywords": ["CPU", "RAM", "Hardware Bridge"]
+    },
+    {
+      "id": "distributions",
+      "type": "bullets",
+      "duration": 45,
+      "title": "The Linux Distros",
+      "bullets": [
+        "Ubuntu: Stable and dev-friendly",
+        "Fedora: Bleeding-edge updates",
+        "Arch Linux: Total granular control",
+        "Debian: Bulletproof server reliability"
+      ],
+      "keywords": ["Ecosystem", "Flavors", "Community"]
+    },
+    {
+      "id": "file_system",
+      "type": "explain",
+      "duration": 45,
+      "title": "Everything is a File",
+      "description": "A logical hierarchy starting at the Root (/). Configuration in /etc, data in /var, users in /home.",
+      "keywords": ["Root Directory", "Hierarchy", "System Logic"]
+    },
+    {
+      "id": "security_permissions",
+      "type": "explain",
+      "duration": 40,
+      "title": "Rock-Solid Security",
+      "description": "Strict ownership and permissions. Use 'sudo' to safely execute administrative tasks.",
+      "keywords": ["Read/Write/Execute", "Root User", "Privileges"]
+    },
+    {
+      "id": "devops_commands",
+      "type": "code_showcase",
+      "duration": 50,
+      "title": "The Power of the Terminal",
+      "description": "Deploy infrastructure and manage servers with simple commands.",
+      "code_lines": [
+        "$ ssh user@cloud-server-ip",
+        "$ sudo apt update && sudo apt upgrade",
+        "$ sudo systemctl status nginx",
+        "$ docker-compose up -d"
+      ]
+    },
+    {
+      "id": "outro",
+      "type": "outro",
+      "duration": 35,
+      "title": "The Foundation of Tech",
+      "subtitle": "Master the terminal, master your career.",
+      "keywords": ["DevOps", "Cloud Hosting", "Full-Stack"]
+    }
+  ]
+}
